@@ -1,0 +1,19 @@
+
+
+body {
+    background-color: palegoldenrod;   
+    font-family: Arial, sans-serif;
+}
+
+.project {
+    background-color: aqua;  
+    padding: 10px;
+    border-left: 5px solid orange;
+    margin-bottom: 10px;
+}
+
+.intern {
+    background-color: green;  
+    padding: 10px;
+    border-left: 5px solid goldenrod;
+}
